@@ -1,0 +1,3 @@
+# PRIVATE SAMPLE PREVIEW. Not the live Brady's site. Do not index.
+User-agent: *
+Disallow: /
